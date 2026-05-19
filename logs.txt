@@ -1,0 +1,10 @@
+2026-05-19 00:02:32.618957 - ÉXITO -> 1. Registro cliente válido
+2026-05-19 00:02:32.620705 - ERROR -> 2. Registro cliente inválido -> El nombre no puede estar vacío
+2026-05-19 00:02:32.621733 - ÉXITO -> 3. Servicio válido
+2026-05-19 00:02:32.623143 - ERROR -> 4. Servicio inválido -> Las horas deben ser mayores que cero
+2026-05-19 00:02:32.627952 - ÉXITO -> 5. Alquiler de equipo
+2026-05-19 00:02:32.629798 - ÉXITO -> 6. Asesoría especializada
+2026-05-19 00:02:32.631649 - ÉXITO -> 7. Reserva exitosa
+2026-05-19 00:02:32.632801 - ERROR -> 8. Reserva fallida -> No se puede procesar una reserva no confirmada
+2026-05-19 00:02:32.633655 - ÉXITO -> 9. Cancelación reserva
+2026-05-19 00:02:32.634471 - ERROR -> 10. Encadenamiento excepción -> Error al convertir texto a número
